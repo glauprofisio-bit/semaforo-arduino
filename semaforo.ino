@@ -1,7 +1,11 @@
-// Semáforo — versão 1
+// Semáforo — versão 2
 const int VERMELHO = 12;
 const int AMARELO = 11;
 const int VERDE = 10;
+
+const unsigned long TEMPO_VERDE = 4000;
+const unsigned long TEMPO_AMARELO = 2000;
+const unsigned long TEMPO_VERMELHO = 5000;
 
 void setup() {
   pinMode(VERMELHO, OUTPUT);
@@ -10,15 +14,18 @@ void setup() {
 }
 
 void loop() {
+  // Verde: passagem dos veículos.
   digitalWrite(VERDE, HIGH);
-  delay(4000);
+  delay(TEMPO_VERDE);
   digitalWrite(VERDE, LOW);
 
+  // Amarelo: atenção.
   digitalWrite(AMARELO, HIGH);
-  delay(2000);
+  delay(TEMPO_AMARELO);
   digitalWrite(AMARELO, LOW);
 
+  // Vermelho: parada dos veículos.
   digitalWrite(VERMELHO, HIGH);
-  delay(5000);
+  delay(TEMPO_VERMELHO);
   digitalWrite(VERMELHO, LOW);
 }
