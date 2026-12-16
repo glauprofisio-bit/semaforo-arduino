@@ -4,7 +4,7 @@ Atividade da Semana 3 do Componente 9 — Primeiros passos com Arduino: eletrôn
 
 ## Descrição
 
-Projeto de um semáforo com Arduino Uno, três LEDs e três resistores de 220 Ω. O ciclo previsto é verde por 4 s, amarelo por 2 s e vermelho por 5 s, repetindo-se a cada 11 segundos.
+Projeto de um semáforo com Arduino Uno, três LEDs e três resistores de 220 Ω. O ciclo programado é verde por 4 s, amarelo por 2 s e vermelho por 5 s, repetindo-se a cada 11 segundos.
 
 | LED | Pino digital | Duração |
 |---|---:|---:|
@@ -16,7 +16,23 @@ Cada LED deve ter o ânodo conectado ao pino correspondente e o cátodo ligado a
 
 ## Circuito no Tinkercad
 
-Link e captura da simulação: pendentes de montagem e teste.
+[Acessar o circuito no Tinkercad](https://www.tinkercad.com/things/iy0G95v9LGU/editel?returnTo=%2Fdashboard&sharecode=34dEUWEQ2tSG2S5RdjYADEPCJDlkelhhB7fxRmMZXpI)
+
+A simulação foi executada e as três fases foram observadas.
+
+**Fase verde — 4 segundos**
+
+![LED verde aceso](semaforo_verde.png)
+
+**Fase amarela — 2 segundos**
+
+![LED amarelo aceso](semaforo_amarelo.png)
+
+**Fase vermelha — 5 segundos**
+
+![LED vermelho aceso](semaforo_vermelho.png)
+
+**Esquema de montagem:**
 
 ![Esquema ilustrativo do circuito](circuito.svg)
 
